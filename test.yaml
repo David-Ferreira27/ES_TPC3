@@ -1,0 +1,10 @@
+appId: com.example.flutter_application_3
+---
+- launchApp
+- assertVisible: "Button 1: OFF"
+
+- tapOn: "Button 1: OFF"
+- assertVisible: "Button 1: ON"
+
+- tapOn: "Button 2: Change Color"
+- assertVisible: "Hi! My name is David Ferreira"
